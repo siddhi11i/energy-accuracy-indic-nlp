@@ -1,0 +1,10 @@
+transformers
+datasets
+codecarbon==2.4.1
+torch
+scikit-learn
+accelerate
+scipy
+pandas
+matplotlib
+huggingface_hub
