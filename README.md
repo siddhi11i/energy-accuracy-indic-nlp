@@ -65,4 +65,4 @@ Energy figures depend on hardware and the regional carbon intensity CodeCarbon d
 
 ## Paper
 
-I-SMAC 2026 (IEEE). Add the paper link here once it is published.
+https://ieeexplore.ieee.org/document/11747606/authors#authors
